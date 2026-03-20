@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import './App.css'
-import Home from './components/Home.jsx'
+import Home from './pages/Home.jsx'
 import AuthPage from './pages/authPage.jsx'
 import { Route, Routes } from 'react-router-dom'
 import ProtectedRoute from './components/ProtectedRoute.jsx'

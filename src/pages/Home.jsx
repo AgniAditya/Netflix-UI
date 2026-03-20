@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react"
-import Navigation from "./Navigation"
+import Navigation from "../components/Navigation"
 
 const Home = () => {
     const [movies,setMovies] = useState([])
