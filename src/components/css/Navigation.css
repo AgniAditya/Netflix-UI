@@ -1,0 +1,86 @@
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+}
+body { 
+    background: #141414; 
+    font-family: sans-serif; 
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 4%;
+    height: 68px;
+    background: #000;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: #E50914;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid transparent;
+    padding: 6px 10px;
+    transition: border-color 0.3s, width 0.3s;
+    width: 36px;
+    overflow: hidden;
+    cursor: pointer;
+    background: transparent;
+}
+.search-box.open {
+    border-color: #fff;
+    background: rgba(0,0,0,0.75);
+    width: 200px;
+    cursor: default;
+}
+.search-box svg { 
+    flex-shrink: 0; 
+    color: #fff; 
+}
+.search-box input {
+background: none;
+border: none;
+    outline: none;
+    color: #fff;
+    font-size: 0.875rem;
+    width: 100%;
+    opacity: 0;
+    pointer-events: none;
+}
+.search-box.open input {
+    opacity: 1;
+    pointer-events: all;
+}
+.search-box input::placeholder { 
+    color: #aaa; 
+}
+
+.signin {
+    background: #E50914;
+    color: #fff;
+    border: none;
+    padding: 8px 18px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.signin:hover { 
+    background: #f6121d; 
+}
