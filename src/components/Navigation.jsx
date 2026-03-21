@@ -2,11 +2,13 @@ import { useState, useRef, useEffect } from "react";
 import './css/Navigation.css'
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faCircleUser } from "@fortawesome/free-solid-svg-icons";
+import { Navigate, useNavigate } from "react-router-dom";
 
 const Navigation = () => {
     const [searchOpen, setSearchOpen] = useState(false);
     const [searchValue, setSearchValue] = useState("");
     const inputRef = useRef(null);
+    const navigate = useNavigate();
     
     useEffect(() => {
         if (searchOpen) inputRef.current?.focus();
@@ -35,7 +37,8 @@ const Navigation = () => {
                     />
                 </div>
                 <div className="profile">
-                    <button style={{border: "none", cursor: "pointer"}}>
+                    <button style={{border: "none", cursor: "pointer"}} 
+                    onClick={() => navigate("/profile",{replace: true})}>
                         <FontAwesomeIcon icon={faCircleUser} style={{
                             color: "white",
                             width: "25",

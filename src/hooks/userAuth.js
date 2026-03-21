@@ -3,11 +3,16 @@ import {
     onAuthStateChanged,
     signInWithEmailAndPassword,
 } from "firebase/auth";
-import { auth } from "../firebase";
+import { auth, db } from "../firebase";
 import { useEffect, useState } from "react";
+import { doc, setDoc } from "firebase/firestore";
 
 const signUp = async (email,password) => {
     const userCredential = await createUserWithEmailAndPassword(auth,email,password)
+    await setDoc(doc(db,"User",userCredential.user.uid), {
+        watchList: [],
+        watchHistory: []
+    })
     return userCredential.user
 }
 

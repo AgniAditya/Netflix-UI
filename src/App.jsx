@@ -3,6 +3,7 @@ import Home from './pages/Home.jsx'
 import AuthPage from './pages/authPage.jsx'
 import { Route, Routes } from 'react-router-dom'
 import {ProtectedRoute , GuestRoute} from './components/ProtectedRoute.jsx'
+import ProfilePage from './pages/ProfilePage.jsx'
 
 function App() {
   
@@ -18,6 +19,9 @@ function App() {
           <Home/>
         </ProtectedRoute>
         } />
+      <Route path='/profile' element={
+        <ProfilePage/>
+      }/>
     </Routes>
   )
 }
